@@ -1,10 +1,23 @@
 import { Component } from '@angular/core';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-root',
-  templateUrl: './app.component.html',
-  styleUrls: ['./app.component.css']
+  templateUrl: './app.component.html'
 })
 export class AppComponent {
-  title = 'cloudkitchenweb';
+  title(title: any) {
+    throw new Error('Method not implemented.');
+  }
+
+  hideLayout = false;
+
+  constructor(private router: Router) {
+    this.router.events.subscribe(() => {
+      const currentRoute = this.router.url;
+      this.hideLayout =
+        currentRoute.includes('/login') ||
+        currentRoute.includes('/signup');
+    });
+  }
 }

@@ -1,0 +1,50 @@
+.profile-page {
+  min-height: calc(100vh - 56px);
+  padding: 40px 20px;
+  background: linear-gradient(
+    135deg,
+    #f0fff4,
+    #80d99c,
+    #f5f7ff
+  );
+}
+
+.page-title {
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+.profile-section {
+  background: #fff;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.profile-section h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+.profile-item {
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.profile-item:hover {
+  background: #f5f5f5;
+}
+
+.profile-item span {
+  display: block;
+  font-weight: 500;
+}
+
+.profile-item small {
+  color: #777;
+  font-size: 13px;
+}

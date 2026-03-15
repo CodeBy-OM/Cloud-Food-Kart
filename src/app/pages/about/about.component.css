@@ -1,0 +1,103 @@
+.about-container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 3rem 1rem;
+}
+
+/* Header */
+.about-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.about-header h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 700;
+}
+
+.about-header span {
+    color: var(--primary-color);
+}
+
+.about-header p {
+    color: #555;
+    margin-top: 0.5rem;
+    font-size: 1.1rem;
+}
+
+/* Content */
+.about-content {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #333;
+}
+
+/* Features */
+.about-features {
+    margin-top: 4rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+}
+
+.feature-box {
+    background: #f8f8f8;
+    padding: 1.5rem;
+    text-align: center;
+    border-radius: 0.75rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-box i {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.feature-box h3 {
+    margin: 0.5rem 0;
+    font-size: 1.2rem;
+}
+
+.feature-box p {
+    font-size: 0.95rem;
+    color: #555;
+}
+
+.feature-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* CTA */
+.about-cta {
+    margin-top: 4rem;
+    padding: 2.5rem 1rem;
+    text-align: center;
+    background-color: #000;
+    border-radius: 0.75rem;
+    color: #fff;
+}
+
+.about-cta h2 {
+    font-size: clamp(1.5rem, 4vw, 2rem);
+    margin-bottom: 1rem;
+}
+
+.about-cta a {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: #000;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.about-cta a:hover {
+    background-color: #fff;
+}

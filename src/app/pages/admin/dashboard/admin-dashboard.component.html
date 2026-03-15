@@ -1,0 +1,37 @@
+<div class="admin-container">
+  <h2>Admin Dashboard</h2>
+
+  <!-- Add Food -->
+  <div class="add-food">
+    <h3>Add New Food</h3>
+
+    <input type="text" placeholder="Food Name" [(ngModel)]="newFood.foodName">
+    <input type="number" placeholder="Price" [(ngModel)]="newFood.foodPrice">
+    <input type="text" placeholder="Image URL" [(ngModel)]="newFood.foodImg">
+
+    <button (click)="addFood()">Add Food</button>
+  </div>
+
+  <!-- Food List -->
+  <table>
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Food</th>
+        <th>Price</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let food of foodList; let i = index">
+        <td>{{ i + 1 }}</td>
+        <td>{{ food.foodName }}</td>
+        <td>₹{{ food.foodPrice }}</td>
+        <td>
+          <button class="delete" (click)="deleteFood(i)">Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

@@ -1,0 +1,19 @@
+<div class="notification-page">
+
+  <h2>🔔 Notifications</h2>
+
+  <div
+    class="notification-card"
+    *ngFor="let note of notifications"
+  >
+    {{ note.message }}
+  </div>
+
+  <div
+    class="no-notification"
+    *ngIf="notifications.length === 0"
+  >
+    No notifications available
+  </div>
+
+</div>

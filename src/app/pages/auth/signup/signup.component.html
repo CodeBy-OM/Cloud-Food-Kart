@@ -1,0 +1,28 @@
+<!-- Top-left brand -->
+<div class="top-left-brand">
+  CloudFoodKart
+</div>
+
+<!-- Centered login card -->
+<div class="login-page">
+  <div class="login-card">
+    <!-- your existing login form here -->
+  </div>
+</div>
+
+<div class="login-container">
+  <div class="login-box">
+    <h2>Create Account</h2>
+
+    <input type="text" placeholder="Full Name" [(ngModel)]="name">
+    <input type="email" placeholder="Email" [(ngModel)]="email">
+    <input type="password" placeholder="Password" [(ngModel)]="password">
+
+    <button (click)="signup()">Signup</button>
+
+    <div class="login-footer">
+      Already have an account?
+      <a routerLink="/login">Login</a>
+    </div>
+  </div>
+</div>

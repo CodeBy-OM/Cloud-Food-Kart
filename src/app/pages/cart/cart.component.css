@@ -1,0 +1,12 @@
+.cart-icon,
+.cart-icon-btn {
+  position: relative;
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-size: 22px;
+}
+
+.cart-icon:hover {
+  transform: scale(1.05);
+}

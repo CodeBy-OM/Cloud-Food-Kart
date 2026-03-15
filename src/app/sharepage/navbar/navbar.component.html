@@ -1,0 +1,83 @@
+<nav class="navbar">
+  <div class="nav-container">
+
+    <!-- LEFT -->
+    <div class="nav-left">
+      <img src="assets/img/logo.img" class="logo-img">
+      <span class="logo-text">Cloud Food Kart</span>
+    </div>
+
+    <!-- CENTER -->
+    <ul class="nav-links">
+      <li><a routerLink="/home" routerLinkActive="active">Home</a></li>
+      <li><a routerLink="/menu" routerLinkActive="active">Menu</a></li>
+      <li><a routerLink="/about" routerLinkActive="active">About</a></li>
+      <li><a routerLink="/contact" routerLinkActive="active">Contact</a></li>
+      <li *ngIf="auth.isAdmin()">
+        <a routerLink="/admin">Dashboard</a>
+      </li>
+    </ul>
+
+    <!-- CART -->
+    <div class="cart-icon" routerLink="/cart">
+      🛒
+      <span class="cart-badge" *ngIf="cartCount > 0">
+        {{ cartCount }}
+      </span>
+    </div>
+
+<div class="nav-right" *ngIf="auth.isLoggedIn()">
+<!-- 🔔 Notification Bell -->
+<div
+  class="notification-icon"
+  routerLink="/notifications"
+>
+  🔔
+  <span
+    class="notification-badge"
+    *ngIf="notifications.length > 0"
+  >
+    {{ notifications.length }}
+  </span>
+</div>
+
+      <!-- 👤 PROFILE -->
+      <div class="profile-wrapper" (click)="toggleProfile()">
+        <div class="avatar">
+          {{ auth.getUserName()[0] | uppercase }}
+        </div>
+        <span class="username">{{ auth.getUserName() }}</span>
+        <i class="bi bi-chevron-down"></i>
+      </div>
+
+      <!-- Profile Dropdown -->
+      <div class="profile-dropdown" *ngIf="showProfile">
+
+        <a routerLink="/profile">
+          <i class="bi bi-person"></i> Profile
+        </a>
+
+        <a routerLink="/change-password">
+          <i class="bi bi-key"></i> Change Password
+        </a>
+
+        <a routerLink="/settings">
+          <i class="bi bi-gear"></i> Settings
+        </a>
+
+        <a routerLink="/billing">
+          <i class="bi bi-credit-card"></i> Billing
+        </a>
+
+        <a routerLink="/help">
+          <i class="bi bi-question-circle"></i> Help
+        </a>
+
+        <hr />
+        <a (click)="logout()" class="logout">Logout</a>
+      </div>
+
+    </div>
+
+  </div>
+</nav>

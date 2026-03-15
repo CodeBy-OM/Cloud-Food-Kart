@@ -1,0 +1,16 @@
+<div class="food-card">
+  <img [src]="product.foodImg" alt="{{ product.foodName }}" />
+
+  <h4>{{ product.foodName }}</h4>
+  <p>{{ product.foodPrice | currency:'INR' }}</p>
+
+  <div *ngIf="qty() > 0; else addBtn" class="cart-controls">
+    <button (click)="remove()">−</button>
+    <span>{{ qty() }}</span>
+    <button (click)="add()">+</button>
+  </div>
+
+  <ng-template #addBtn>
+    <button class="add-btn" (click)="add()">ADD</button>
+  </ng-template>
+</div>

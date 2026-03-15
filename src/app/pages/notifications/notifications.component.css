@@ -1,0 +1,19 @@
+.notification-page {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.notification-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.no-notification {
+  text-align: center;
+  color: gray;
+  margin-top: 20px;
+}

@@ -1,0 +1,53 @@
+<div class="container mt-5">
+  <h2 class="text-center mb-4">🛒 Your Cart</h2>
+
+  <!-- Empty cart -->
+  <div *ngIf="cartItems.length === 0" class="text-center">
+    <p>Your cart is empty</p>
+    <a routerLink="/menu" class="btn btn-success mt-3">
+      Go to Menu
+    </a>
+  </div>
+
+  <!-- Cart items -->
+  <div *ngIf="cartItems.length > 0">
+    <div class="card mb-3" *ngFor="let item of cartItems">
+      <div class="row align-items-center">
+        <div class="col-md-3">
+          <img
+            [src]="item.foodImg"
+            class="img-fluid rounded"
+            alt="{{ item.foodName }}"
+          />
+        </div>
+
+        <div class="col-md-6">
+          <h5>{{ item.foodName }}</h5>
+          <p>Price: ₹{{ item.foodPrice }}</p>
+          <p>Quantity: {{ item.qty }}</p>
+        </div>
+
+        <div class="col-md-3 text-end fw-bold">
+          ₹{{ item.foodPrice * item.qty }}
+        </div>
+      </div>
+    </div>
+
+    <!-- Summary -->
+    <div class="card p-3 mt-4">
+      <h5 class="d-flex justify-content-between">
+        <span>Total Items</span>
+        <span>{{ totalItems }}</span>
+      </h5>
+
+      <h5 class="d-flex justify-content-between mt-2">
+        <span>Total Amount</span>
+        <span>₹{{ totalAmount }}</span>
+      </h5>
+
+      <button class="btn btn-success w-100 mt-3">
+        Proceed to Checkout
+      </button>
+    </div>
+  </div>
+</div>
